@@ -1,0 +1,228 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cozy Café</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <style>
+    /* Reset and Body */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fdfff5;
+      color: #0b55af;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background-color: #a0c0d3;
+      color: rgb(13, 76, 155);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 3em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 10px;
+    }
+
+    nav ul li a {
+      color: rgb(9, 75, 155);
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .hero img {
+      width: 100%;
+      height: auto;
+      max-height: 500px;
+      object-fit: cover;
+    }
+
+    .hero .overlay {
+      position: absolute;
+      top: 30%;
+      left: 10%;
+      color: white;
+      text-shadow: 2px 2px 5px #1d1d1e;
+    }
+
+    .hero h2 {
+      font-size: 3em;
+      font-family: 'times new roman', formal;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+    }
+
+    /* Sections */
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .menu, .gallery, .contact {
+      background-color: #fff;
+      margin: 20px 0;
+    }
+
+    .menu h2, .gallery h2, .contact h2 {
+      font-family: 'times new roman', formal;
+      color: #527487;
+      margin-bottom: 30px;
+    }
+
+    .menu-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .menu-item {
+      width: 250px;
+    }
+
+    .menu-item img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .menu-item h3 {
+      margin-top: 10px;
+    }
+
+    .gallery img {
+      width: 80%;
+      max-width: 600px;
+      border-radius: 10px;
+    }
+
+    /* Contact */
+    .contact p {
+      font-size: 1.1em;
+      margin: 10px 0;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #7e9fbc;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .menu-items {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .hero .overlay {
+        left: 5%;
+        top: 20%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <header>
+    <h1>Cozy Café</h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section class="hero" id="hero">
+    <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0" alt="Cafe Banner" />
+    <div class="center">
+      <h2>Welcome to Cozy Café</h2>
+      <p>Fresh brews ,delicious bites, and warm vibes</p>
+</div>
+
+
+
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Coffee">
+        <h3>cappuccino</h3>
+        <p>Rs 99</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="Pasta">
+        <h3>veggie noodle</h3>
+        <p>Rs 299</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add" alt="Dessert">
+        <h3>double patty burger</h3>
+        <p>Rs 320</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <h2>Our Space</h2>
+    <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2" alt="Cafe Interior">
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 123 Coffee Lane, Mocha Town</p>
+    <p>📞 1234567899</p>
+    <p>📧 contact@cozycafe.com</p>
+  </section>
+
+</body>
+</html>
